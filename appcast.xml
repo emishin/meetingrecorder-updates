@@ -7,6 +7,42 @@
         <language>en</language>
 
         <item>
+            <title>Version 1.6.14</title>
+            <pubDate>Sun, 20 Dec 2026 13:52:20 +0000</pubDate>
+            <sparkle:version>52</sparkle:version>
+            <sparkle:shortVersionString>1.6.14</sparkle:shortVersionString>
+            <!-- 1.6.3–1.6.4 (builds 41–42) ship Sparkle ≤2.8.1, which can't install on
+                 macOS 26+ (cache folder ending in ".app"): tell them, link to manual steps. -->
+            <sparkle:informationalUpdate>
+                <sparkle:belowVersion>43</sparkle:belowVersion>
+            </sparkle:informationalUpdate>
+            <link>https://meetingsrecorder.com/update</link>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>MeetingRecorder 1.6.14</h2>
+                <p>Everything new since 1.6.11:</p>
+                <ul>
+                    <li>The app is now in German, French, Japanese and Portuguese (Brazil) too, and fully in Russian. It follows the language of your Mac</li>
+                    <li>Recording continues when you switch microphones or headphones during a call</li>
+                    <li>The "Input device" setting now works reliably</li>
+                    <li>Fixed several crashes and freezes</li>
+                    <li>Fewer unnecessary prompts to record</li>
+                    <li>The "Record this call?" window no longer has a shadow around it</li>
+                    <li>The menu shows how many transcriptions you have left this month and when they come back</li>
+                    <li>Summaries no longer use up a transcription</li>
+                    <li>When the monthly limit is reached, recordings wait and can be transcribed after it resets or with Pro</li>
+                    <li>Early user price for MeetingRecorder Pro until December 31: $5/month for the first year ($60, billed yearly)</li>
+                    <li>The last setup step compares Free and Pro</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/emishin/meetingrecorder-updates/releases/download/v1.6.14/MeetingRecorder-1.6.14.dmg"
+                sparkle:edSignature="mNL8ud5s50dD8o4rd+ncORKmDw37DOLnWbf4hVWKut8FTTzG4+IXIV4PbpCaYbHFMBcmxKbfE1OT3Zx0zeZZBA=="
+                length="5376164"
+                type="application/octet-stream" />
+        </item>
+
+        <item>
             <title>Version 1.6.13</title>
             <pubDate>Sun, 20 Dec 2026 10:40:10 +0000</pubDate>
             <sparkle:version>51</sparkle:version>
